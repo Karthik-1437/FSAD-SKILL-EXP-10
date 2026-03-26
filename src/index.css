@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f8fb;
+  color: #222;
+  padding: 24px;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.student-manager .form-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 16px;
+}
+
+.student-manager label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.student-manager input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  min-width: 160px;
+}
+
+.add-btn, .del-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #2b7cff;
+  color: #fff;
+}
+
+.del-btn {
+  background: #ff6b6b;
+  color: #fff;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table th, .students-table td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.students-table thead th {
+  background: #fafafa;
+}
+
+.empty {
+  color: #777;
+  font-style: italic;
+}
